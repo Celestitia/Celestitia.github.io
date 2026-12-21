@@ -1,0 +1,9 @@
+zh-CN:
+  sidebar:
+    links: 更多链接
+  post:
+    copyright:
+      author: By
+      link: 链接
+      license_title: 写于
+      license_content: "Ceres的幻境 · 采用 %s 许可协议"

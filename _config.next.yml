@@ -1,0 +1,99 @@
+# NexT v8 Alternate Theme Config
+# Docs: https://theme-next.js.org/docs/getting-started/configuration
+
+cache:
+  enable: true
+
+# 清理未启用功能对应的多余静态文件
+minify: true
+
+# 自定义文件注入
+custom_file_path:
+  style: source/_data/styles.styl
+
+# 主题外观方案
+scheme: Mist
+
+# 跟随系统亮/暗色模式
+darkmode: true
+
+# 导航菜单
+menu:
+  home: / || fa fa-home
+  categories: /categories/ || fa fa-th
+  archives: /archives/ || fa fa-archive
+
+# 侧边栏设置（NexT v8 移动端默认可用）
+sidebar:
+  position: left
+  display: post
+  padding: 18
+  offset: 12
+
+# 头像（文件位于 source/images/avatar.png）
+avatar:
+  url: /images/avatar.png
+  rounded: false
+  rotated: false
+
+site_state: true
+
+# 社交与订阅链接（RSS 原生集成，无需魔改模板）
+social:
+  E-Mail: mailto:celestisia@outlook.com || fa fa-envelope
+  "QQ (2436159327)": "tencent://message/?uin=2436159327&Site=&Menu=yes || fab fa-qq"
+  RSS: /atom.xml || fa fa-rss
+
+social_icons:
+  enable: true
+  icons_only: false
+  transition: false
+
+# 友情链接（标题在 source/_data/languages.yml 的 sidebar.links 中配置）
+links_settings:
+  icon: fa fa-link
+  layout: block
+
+links:
+  或许以后会有: "https://ceres-illusion.top"
+
+# 页脚设置
+footer:
+  since: 2025
+  powered: false
+
+# 文章底部版权声明（文案在 source/_data/languages.yml 中配置）
+creative_commons:
+  license: by-nc-sa
+  size: small
+  sidebar: false
+  post: true
+  language:
+
+# 代码块设置
+codeblock:
+  copy_button:
+    enable: true
+    style: flat
+
+# 数学公式（按需加载，文章 front-matter 加 mathjax: true 时启用）
+math:
+  every_page: false
+  mathjax:
+    enable: true
+    tags: ams
+
+# 站内本地搜索
+local_search:
+  enable: true
+  top_n_per_article: 1
+  unescape: false
+  preload: false
+
+# 评论系统说明：
+# NexT v8 已移除内置 Valine，且 LeanCloud 公共服务将于 2027-01-12 停服。
+# 评论暂未启用，待后续接入 Giscus / Waline / Twikoo 时在此配置。
+comments:
+  style: tabs
+  storage: true
+  lazyload: false
