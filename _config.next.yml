@@ -30,9 +30,9 @@ sidebar:
   padding: 18
   offset: 12
 
-# 头像（文件位于 source/images/avatar.png）
+# 头像（文件位于 source/images/avatar.webp）
 avatar:
-  url: /images/avatar.png
+  url: /images/avatar.webp
   rounded: false
   rotated: false
 
@@ -82,6 +82,9 @@ math:
   mathjax:
     enable: true
     tags: ams
+
+# 点击文章图片放大查看
+mediumzoom: true
 
 # 站内本地搜索
 local_search:
