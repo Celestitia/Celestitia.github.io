@@ -3,7 +3,7 @@ title: 不专业的边狱巴士体系评价（只有两个）
 categories: 游戏生涯
 date: 2025-11-04 13:28:00
 tags:
-top: false
+sticky:
 hidden: false
 ---
 玩这游戏已经四个月了，来简评一下我玩过的体系。

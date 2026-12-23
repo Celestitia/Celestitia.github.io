@@ -131,12 +131,20 @@ hide_posts:
   filter: hidden # 隐藏文章的 front-matter 标识，也可以改成其他你喜欢的名字
   noindex: true # 为隐藏的文章添加 noindex meta 标签，阻止搜索引擎收录
   hexo_7_compatibility_patch: true # 显式启用兼容补丁（hexo-hide-posts 仅自动检测 7.x）
-  # 设置白名单，白名单中的 generator 可以访问隐藏文章
-  # 常见的 generators 有：index, tag, category, archive, sitemap, feed, etc.
-  # allowlist_generators: []
-  allowlist_generators: ['index','tag','category','archive','sitemap']
-  
-  # 设置黑名单，黑名单中的 generator 不可以访问隐藏文章
-  # 如果同时设置了黑名单和白名单，白名单的优先级更高
-  # blocklist_generators: ['*']
-  blocklist_generators: ['feed']
+  # 全站隐藏：hidden: true 的文章仅通过直链访问，不出现在首页、归档、分类、标签、搜索、RSS 与 Sitemap 中
+  allowlist_generators: []
+  blocklist_generators: ['*']
+
+# 本地搜索索引：https://github.com/next-theme/hexo-generator-searchdb
+search:
+  path: search.json
+  field: post
+  content: true
+  format: striptags
+
+# 站点地图：https://github.com/hexojs/hexo-generator-sitemap
+sitemap:
+  path: sitemap.xml
+  rel: true
+  tags: true
+  categories: true

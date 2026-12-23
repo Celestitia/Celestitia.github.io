@@ -90,10 +90,27 @@ local_search:
   unescape: false
   preload: false
 
-# 评论系统说明：
-# NexT v8 已移除内置 Valine，且 LeanCloud 公共服务将于 2027-01-12 停服。
-# 评论暂未启用，待后续接入 Giscus / Waline / Twikoo 时在此配置。
+# 评论系统（Giscus，依赖 hexo-next-giscus）
+# 启用步骤：
+# 1. 在 GitHub 仓库 Settings -> General -> Features 中开启 Discussions
+# 2. 安装 Giscus GitHub App：https://github.com/apps/giscus
+# 3. 打开 https://giscus.app/zh-CN 选择仓库与分类，复制 category_id 填到下方并将 enable 改为 true
 comments:
   style: tabs
   storage: true
   lazyload: false
+
+giscus:
+  enable: true
+  repo: Celestitia/Celestitia.github.io
+  repo_id: R_kgDOPqyQGw
+  category: Announcements
+  category_id: DIC_kwDOPqyQG84DOA9N # 开启 Discussions 后从 https://giscus.app/zh-CN 获取并填入
+  mapping: pathname
+  strict: 0
+  reactions_enabled: 1
+  emit_metadata: 0
+  theme: preferred_color_scheme
+  lang: zh-CN
+  input_position: top
+  loading: lazy
