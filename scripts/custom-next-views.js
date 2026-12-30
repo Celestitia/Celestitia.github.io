@@ -35,8 +35,8 @@ hexo.on('generateBefore', () => {
 
   {%- if page.current == 1 %}
     <div class="custom-index-header">
-      <div class="main-title" role="heading" aria-level="2">幻境一瞬</div>
-      <p class="sub-title">在这找到所有的奇思妙想</p>
+      <div class="main-title" role="heading" aria-level="2">{{ site.data.site_custom.hero_title if (site.data.site_custom and site.data.site_custom.hero_title) else '幻境一瞬' }}</div>
+      <p class="sub-title">{{ site.data.site_custom.hero_subtitle if (site.data.site_custom and site.data.site_custom.hero_subtitle) else '在这找到所有的奇思妙想' }}</p>
     </div>
   {%- endif %}`;
     return content.replace(anchor, snippet);
@@ -62,7 +62,7 @@ hexo.on('generateBefore', () => {
     const replacement = `<span class="collection-header custom-archive-header">
           已归档文章总数：{{ site.posts.length }} (不包含测试页面)
           <br>
-          想要看些什么？
+          {{ site.data.site_custom.archive_subtitle if (site.data.site_custom and site.data.site_custom.archive_subtitle) else '想要看些什么？' }}
         </span>`;
     return content.replace(anchor, replacement);
   });
